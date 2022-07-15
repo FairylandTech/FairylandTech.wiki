@@ -1,1 +1,1 @@
-<center>[HomePage](https://github.com/AliceEngineerPro)</center>
+[HomePage](https://github.com/AliceEngineerPro)
