@@ -5,45 +5,45 @@
 > ---
 >
 > <font color="red">**写在前面的话**</font>
-> 
+>
 > <font color="red">**建议先读项目的[注意事项与维护](#warnings_1)章节的内容**</font>
-> 
+>
 > <font color="red">**阅读代码块时请注意注释内容**</font>
-> 
+>
 > **1. 文章使用操作系统为Ubuntu 20.04 LTS (CPU架构: x86_64))**
-> 
+>
 > **2. 所有图示GPU信息均为NVIDIA-Tesla A100 80G**
-> 
+>
 > **3. 常用网址:**
-> 
+>
 > [清华开源软件镜像站](https://mirrors.tuna.tsinghua.edu.cn/)
-> 
+>
 > [阿里巴巴开源镜像站](https://developer.aliyun.com/mirror/)
-> 
+>
 > [NVIDIA驱动下载官网](https://www.nvidia.cn/Download/index.aspx?lang=cn)
-> 
+>
 > [CUDA Toolkit下载官网](https://developer.nvidia.com/cuda-toolkit-archive)
-> 
+>
 > [CUDA驱动下载官网](https://developer.nvidia.com/rdp/cudnn-download)
-> 
+>
 > [Anaconda官网](https://www.anaconda.com/products/distribution)
-> 
+>
 > [PyTorch官网](https://pytorch.org)
-> 
+>
 > **4. 域名为 `blog.alicehome.ltd` 的所有下载链接如有不可用请电邮: alice.engineer@yeah.net**
-> 
+>
 > <font color="red">**如有其他问题请及时取得联系**</font>
 >
 > ---
 >
 > **联系方式:**
-> 
+>
 > TEL: +86-173-1308-3751
-> 
+>
 > E-mail: alice.engineer@yeah.net
-> 
+>
 > WeChat: AliceEngineerT
-> 
+>
 > QQNumber: 489261538**
 >
 > ---
@@ -242,11 +242,16 @@ pip install -r requirements.txt
 
 ```bash
 # 直接运行
+## tty终端
 python run.py
 # 放置进程运行
+## tty终端
 python run.py &
 # 日志输入进程运行
+## tty终端
 python run.py > {logger.path} &
+## shh终端
+nohup python run.py > {logger.path} 2>&1 &
 ```
 
 <span id = "warnings_1"></span>
