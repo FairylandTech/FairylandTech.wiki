@@ -30,7 +30,7 @@
 >
 > [PyTorch官网](https://pytorch.org)
 >
-> **4. 域名为 `blog.alicehome.ltd` 的所有下载链接如有不可用请电邮: alice.engineer@yeah.net**
+> **4. 域名为 `blog.alicehome.ltd` 的所有下载链接如有不可用请电邮: alice_engineer@yeah.net**
 >
 > <font color="red">**如有其他问题请及时取得联系**</font>
 >
@@ -250,7 +250,7 @@ python run.py &
 # 日志输入进程运行
 ## tty终端
 python run.py > {logger.path} &
-## shh终端
+## ssh终端
 nohup python run.py > {logger.path} 2>&1 &
 ```
 
